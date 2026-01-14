@@ -88,7 +88,7 @@ ${profileContext}
 Provide a brief recruiter-focused summary of this candidate.`,
         },
       ],
-      model: 'llama-3.1-8b-instant',
+      model: 'llama-3.3-70b-versatile',
       temperature: 0.3,
       max_tokens: 150,
     });
