@@ -1,0 +1,26 @@
+{
+  "name": "recruit-em-clone",
+  "version": "1.0.0",
+  "description": "LinkedIn profile finder using Google Custom Search and Groq AI",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "test:query": "tsc && node dist/test-query-approaches.js",
+    "test:new": "tsc && node dist/test-new-approach.js"
+  },
+  "keywords": ["linkedin", "recruiter", "search", "groq", "ai"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "groq-sdk": "^0.7.0",
+    "googleapis": "^144.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

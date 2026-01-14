@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__query-docs",
+      "Bash(npm run build:*)",
+      "Bash(npm start:*)",
+      "Bash(npm run test:query:*)",
+      "Bash(npm run test:new:*)",
+      "WebFetch(domain:developers.google.com)",
+      "WebFetch(domain:support.google.com)",
+      "Bash(node -e:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "langgraph-docs",
+    "langchain-docs",
+    "context7"
+  ]
+}
